@@ -1,0 +1,6 @@
+{
+  "name": "Cleaning Web Agency Landing Page",
+  "description": "청소업체 전문 웹사이트 제작 에이전시의 친근하고 따뜻한 모바일 랜딩 페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

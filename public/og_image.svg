@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Definitions for gradients, filters, etc -->
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#071913" />
+      <stop offset="100%" stop-color="#03251a" />
+    </linearGradient>
+    
+    <!-- Accent Emerald Gradient -->
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <!-- Card Shadow -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    
+    <!-- Glow Effect -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+
+  <!-- Abstract decorative background glow -->
+  <circle cx="1050" cy="150" r="250" fill="#10b981" opacity="0.15" filter="url(#glow)" />
+  <circle cx="150" cy="500" r="200" fill="#eab308" opacity="0.08" filter="url(#glow)" />
+
+  <!-- Grid Pattern Overlay for high-tech web agency feel -->
+  <path d="M 0,50 L 1200,50 M 0,100 L 1200,100 M 0,150 L 1200,150 M 0,200 L 1200,200 M 0,250 L 1200,250 M 0,300 L 1200,300 M 0,350 L 1200,350 M 0,400 L 1200,400 M 0,450 L 1200,450 M 0,500 L 1200,500 M 0,550 L 1200,550" stroke="#1e293b" stroke-width="1" opacity="0.15" />
+  <path d="M 100,0 L 100,630 M 200,0 L 200,630 M 300,0 L 300,630 M 400,0 L 400,630 M 500,0 L 500,630 M 600,0 L 600,630 M 700,0 L 700,630 M 800,0 L 800,630 M 900,0 L 900,630 M 1000,0 L 1000,630 M 1100,0 L 1100,630" stroke="#1e293b" stroke-width="1" opacity="0.15" />
+
+  <!-- Left Side: Content & Copywriting -->
+  <g transform="translate(100, 0)">
+    
+    <!-- Tag: 청소업체 전문 웹 에이전시 -->
+    <rect x="0" y="115" width="245" height="42" rx="21" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+    <text x="20" y="141" font-family="'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="800" fill="#10b981" letter-spacing="1">🧹 청소업 전문 웹에이전시</text>
+
+    <!-- Question Line -->
+    <text x="0" y="225" font-family="'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="44" font-weight="900" fill="#34d399" letter-spacing="-1">청소 문의가 적다면?</text>
+
+    <!-- Main Heading -->
+    <text x="0" y="315" font-family="'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="-2">홈페이지부터 점검해보세요</text>
+
+    <!-- Sub Copy Box -->
+    <rect x="0" y="375" width="460" height="60" rx="15" fill="url(#emeraldGrad)" filter="url(#shadow)" />
+    <text x="25" y="412" font-family="'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="22" font-weight="900" fill="#ffffff" letter-spacing="-0.5">청소업 맞춤 랜딩페이지 제작 ✨</text>
+
+    <!-- Details/Bullet list -->
+    <g transform="translate(5, 480)">
+      <circle cx="10" cy="10" r="4" fill="#fbbf24" />
+      <text x="25" y="15" font-family="'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="700" fill="#94a3b8">실시간 카톡상담 및 즉시 전화연결 최적화</text>
+      
+      <circle cx="10" cy="40" r="4" fill="#fbbf24" />
+      <text x="25" y="45" font-family="'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="700" fill="#94a3b8">고객 신뢰도를 높여주는 시공사례 포트폴리오</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Graphic Elements & Isometric Mockup -->
+  <g transform="translate(730, 110)">
+    <!-- Decorative Floating Elements -->
+    <!-- Bubble 1 -->
+    <circle cx="280" cy="30" r="25" fill="#38bdf8" opacity="0.2" filter="url(#glow)" />
+    <!-- Bubble 2 -->
+    <circle cx="-50" cy="320" r="35" fill="#fbbf24" opacity="0.15" filter="url(#glow)" />
+    
+    <!-- Main Device Mockup (Browser Window) -->
+    <rect x="0" y="40" width="360" height="360" rx="24" fill="#1e293b" stroke="#334155" stroke-width="3" filter="url(#shadow)" />
+    
+    <!-- Browser Top Bar -->
+    <rect x="0" y="40" width="360" height="45" rx="24" fill="#0f172a" />
+    <!-- Cover bottom corners of top bar rx -->
+    <rect x="0" y="65" width="360" height="20" fill="#0f172a" />
+    
+    <!-- Browser Dots -->
+    <circle cx="25" cy="62" r="6" fill="#f87171" />
+    <circle cx="45" cy="62" r="6" fill="#fbbf24" />
+    <circle cx="65" cy="62" r="6" fill="#34d399" />
+    
+    <!-- Browser URL bar -->
+    <rect x="90" y="52" width="240" height="20" rx="10" fill="#1e293b" />
+    <text x="105" y="66" font-family="monospace" font-size="10" fill="#64748b">cleanweb.studio</text>
+
+    <!-- Browser Page Content -->
+    <!-- Hero Box -->
+    <rect x="20" y="105" width="320" height="120" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <rect x="35" y="125" width="130" height="12" rx="6" fill="#10b981" />
+    <rect x="35" y="145" width="220" height="20" rx="6" fill="#ffffff" />
+    <rect x="35" y="175" width="170" height="10" rx="5" fill="#475569" />
+    
+    <!-- Sparkling effect in browser mockup -->
+    <path d="M 290,130 L 295,140 L 305,145 L 295,150 L 290,160 L 285,150 L 275,145 L 285,140 Z" fill="#fbbf24" />
+    
+    <!-- Service cards inside browser -->
+    <rect x="20" y="240" width="150" height="100" rx="12" fill="#111827" stroke="#10b981" stroke-width="1.5" />
+    <rect x="35" y="255" width="60" height="10" rx="5" fill="#10b981" />
+    <rect x="35" y="275" width="120" height="8" rx="4" fill="#475569" />
+    <rect x="35" y="290" width="100" height="8" rx="4" fill="#334155" />
+    <!-- CTA inside mock card -->
+    <rect x="35" y="310" width="120" height="16" rx="8" fill="#10b981" />
+
+    <rect x="190" y="240" width="150" height="100" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5" />
+    <rect x="205" y="255" width="60" height="10" rx="5" fill="#e2e8f0" />
+    <rect x="205" y="275" width="120" height="8" rx="4" fill="#475569" />
+    <rect x="205" y="290" width="100" height="8" rx="4" fill="#334155" />
+    <!-- CTA inside mock card -->
+    <rect x="205" y="310" width="120" height="16" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" />
+
+    <!-- 3D floating phone badge -->
+    <g transform="translate(-40, 180)" filter="url(#shadow)">
+      <rect x="0" y="0" width="70" height="70" rx="20" fill="#10b981" stroke="#ffffff" stroke-width="3" />
+      <path d="M 23,23 C 23,23 25,28 27,30 C 29,32 32,34 35,35 C 38,36 41,36 43,34 C 45,32 47,27 47,27 C 47,27 44,25 41,24 L 38,27 C 36,26 34,24 33,23 C 32,22 30,20 29,18 L 32,15 C 31,12 29,9 29,9 C 29,9 24,11 22,13 C 20,15 20,18 21,21 C 22,24 23,23 23,23 Z" fill="#ffffff" transform="translate(1, 1)" />
+    </g>
+
+    <!-- 3D floating talk badge -->
+    <g transform="translate(310, 150)" filter="url(#shadow)">
+      <rect x="0" y="0" width="70" height="70" rx="20" fill="#fbbf24" stroke="#ffffff" stroke-width="3" />
+      <path d="M 20,20 H 50 V 42 H 28 L 20,50 V 20 Z" fill="#78350f" />
+    </g>
+  </g>
+</svg>

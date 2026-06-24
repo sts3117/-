@@ -82,30 +82,30 @@ export default function ContactModal({ type, onClose }: ContactModalProps) {
       
       const lowerText = userText.toLowerCase();
       if (lowerText.includes('가격') || lowerText.includes('비용') || lowerText.includes('얼마')) {
-        reply = '비용이 가장 궁금하시죠! 저희는 불필요한 거품을 쏙 빼고, 초기 세팅비 20만원선부터 맞춤제작까지 사장님 상황에 맞게 유연하게 지어드려요. 구경만 하셔도 무료 포트폴리오를 제공하니 편하게 연락주세요! 💛';
+        reply = '비용이 가장 궁금하시죠! 저희는 불필요한 거품을 쏙 빼고, 기본형 40만원선부터 맞춤제작까지 사장님 상황에 맞게 유연하게 지어드려요. 구경만 하셔도 무료 포트폴리오를 제공하니 편하게 연락주세요! 💛';
       } else if (lowerText.includes('기간') || lowerText.includes('언제') || lowerText.includes('며칠')) {
-        reply = '보통 기획안 접수 후 평균 3일에서 길어야 일주일 내로 즉시 사용 가능한 홈페이지가 완성됩니다! 당장 다음 주 블로그 광고부터 바뀐 링크를 붙여보실 수 있도록 신속하게 제작해 드려요. ⚡';
-      } else if (lowerText.includes('블로그') || lowerText.includes('광고') || lowerText.includes('당근')) {
-        reply = '맞습니다! 블로그나 당근마켓 광고는 전단지 뿌리는 역할로 최고예요! 단지, 그 광고를 보고 들어온 손란 고객들이 "오 여기 제대로 하는 정식 업체네"라고 안심하도록 도장(낙점)을 찍어주는 신뢰의 명함이 바로 저희가 지어드릴 전문 홈페이지입니다. 시너지가 대단해요!';
-      } else if (lowerText.includes('추천') || lowerText.includes('포트폴리오')) {
-        reply = '저희 포트폴리오 사이트 "ViewPpom Studio"에 오시면 입주청소, 사무실정리, 준공청소 등 업종에 딱 맞춘 수십 개의 레퍼런스를 보실 수 있어요. 바로 밑에 안내 링크로 구경가보셔도 좋습니다! 😍';
+        reply = '보통 기획안 접수 후 평균 3일에서 길어야 일주일 내로 즉시 사용 가능한 홈페이지가 완성됩니다! 당장 다음 주 블로그 말고 우리만의 명품 홈페이지에서 원클릭 예약을 받아보세요!';
+      } else if (lowerText.includes('블로그') || lowerText.includes('cafe') || lowerText.includes('카페') || lowerText.includes('네이버')) {
+        reply = '블로그만으로는 신뢰를 주기 어렵습니다. 전용 홈페이지가 있으면 안심보증서, 책임 마크 등으로 신뢰 장치들을 한 곳에 담아 이탈 없는 확실한 상담 예약을 유도합니다. 블로그 링크도 연결 가능해요!';
+      } else if (lowerText.includes('포트폴리오') || lowerText.includes('샘플') || lowerText.includes('구경')) {
+        reply = '포트폴리오는 바로 위 탭이나 "포트폴리오 안내"에서 바로 확인하실 수 있습니다! 또한 viewppom.com에 접속하시면 실제 대박 매출을 내고 있는 다른 청소 사장님들의 사례가 가득하답니다!';
       }
 
       setMessages(prev => [...prev, {
         id: prev.length + 1,
         sender: 'mascot',
         text: reply,
-        time: nowTime
+        time: new Date().toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' })
       }]);
       setIsTyping(false);
-    }, 1200);
+    }, 1000);
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/40 backdrop-blur-sm p-0 sm:p-4" id="consultation-modal">
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/25 backdrop-blur-sm p-0 sm:p-4" id="consultation-modal">
       {/* Background click close */}
       <div className="absolute inset-0" onClick={onClose} />
-
+ 
       {/* Modal Card */}
       <div className="relative bg-white w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh] sm:max-h-[85vh] z-10 border border-gray-100">
         
@@ -139,6 +139,13 @@ export default function ContactModal({ type, onClose }: ContactModalProps) {
             {type === 'kakao' && '부재중 걱정 없는 인공지능 도우미와 실시간 맞춤 챗'}
             {type === 'portfolio' && 'ViewPpom 스튜디오가 엄선한 청소업계 대박 난 홈페이지 디자인들'}
           </p>
+
+          {/* REQUIRED NOTICE BANNER */}
+          <div className="mt-3 bg-teal-950/40 border border-emerald-400/30 rounded-xl px-3 py-2 text-center shadow-inner">
+            <p className="text-xs sm:text-xs font-black text-yellow-300 tracking-tight leading-normal">
+              ✨ 본 사이트는 반짝웹 스튜디오가 제공하는 청소업계 전용 '예약 집중형' 실제 작동 샘플 웹입니다.
+            </p>
+          </div>
         </div>
 
         {/* Scrollable Content Body */}
